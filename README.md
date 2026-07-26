@@ -33,3 +33,7 @@ Anything that leaves marketing for the product — sign in, sign up, dashboard �
 `https://app.vectr.so`). Point that at `http://localhost:3000` when running the app locally.
 
 Never use a bare `<Link href="/login">` here; that route doesn't exist on this domain.
+
+The app redirects its own unmatched paths back here: `app.vectr.so/pricing` 307s to `vectr.so/pricing`.
+That mapping lives in `MARKETING_ROUTES` in the app repo (`apps/web/src/lib/marketing-site.ts`) —
+add any new route here to that list too, or the deep link falls back to `vectr.so`.
