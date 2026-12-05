@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import PostHogProvider from "@/components/PostHogProvider";
 import "./globals.css";
+import { NextCanvasOverlay } from '@rishi-thak/nextcanvas';
 
 const geistSans = localFont({
   src: "./fonts/Geist-VariableFont_wght.ttf",
@@ -37,7 +38,7 @@ const instrumentSerif = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL("https://vectr.so"),
   title: "Vectr - Product AI",
-  description: "The AI-native workspace for Product Managers. Figure out what to build, not just how.",
+  description: "Self-driving product agents for Product Managers. Put your product on autopilot.",
 };
 
 export default function RootLayout({
@@ -52,6 +53,7 @@ export default function RootLayout({
       >
         <PostHogProvider />
         {children}
+        {process.env.NODE_ENV === 'development' && <NextCanvasOverlay />}
       </body>
     </html>
   );

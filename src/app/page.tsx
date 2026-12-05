@@ -19,20 +19,8 @@ export default function Home() {
                 />
               </div>
               <p className="text-[15px] text-[#1A1A1A]/60 leading-relaxed max-w-[240px] font-light">
-                The intelligence-native workspace built specifically for the high-stakes world of
-                Product Management.
+                Self-driving product agents, powered by an intelligence-native workspace.
               </p>
-            </div>
-
-            <div>
-              <h4 className="text-[12px] font-bold text-[#1A1A1A]/60 mb-6 uppercase tracking-widest">
-                Resources
-              </h4>
-              <nav className="flex flex-col gap-4 text-[14px]">
-                <FooterLink href="/documentation">Documentation</FooterLink>
-                <FooterLink href="/community">Community</FooterLink>
-                <FooterLink href="/pricing">Pricing</FooterLink>
-              </nav>
             </div>
 
             <div>
@@ -40,27 +28,14 @@ export default function Home() {
                 Company
               </h4>
               <nav className="flex flex-col gap-4 text-[14px]">
-                <FooterLink href="/about">About Us</FooterLink>
                 <FooterLink href="/careers">Careers</FooterLink>
-                <FooterLink href="/contact">Contact</FooterLink>
-              </nav>
-            </div>
-
-            <div>
-              <h4 className="text-[12px] font-bold text-[#1A1A1A]/60 mb-6 uppercase tracking-widest">
-                Legal
-              </h4>
-              <nav className="flex flex-col gap-4 text-[14px]">
-                <FooterLink href="#">Privacy Policy</FooterLink>
-                <FooterLink href="#">Terms of Service</FooterLink>
-                <FooterLink href="#">Security</FooterLink>
               </nav>
             </div>
           </div>
 
           <div className="pt-12 border-t border-[#1A1A1A]/05 flex justify-center items-center">
             <p className="text-[12px] text-[#1A1A1A]/60 font-medium">
-              © 2026 Vectr and/or Vector. All rights reserved.
+              © 2026 Vectr. All rights reserved.
             </p>
           </div>
         </div>
